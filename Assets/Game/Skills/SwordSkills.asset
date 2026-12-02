@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 35ede6bc4481b7045a1996121109f06b, type: 3}
+  m_Name: SwordSkills
+  m_EditorClassIdentifier: 
+  slots:
+  - {fileID: 11400000, guid: 453ab57dc758d5e40a59c9ebf359aa17, type: 2}
+  - {fileID: 11400000, guid: 0cdb640128c4a28499c9f4f6b4455f36, type: 2}
+  - {fileID: 11400000, guid: 790d28717433bb54281958496dfbf015, type: 2}
+  - {fileID: 0}

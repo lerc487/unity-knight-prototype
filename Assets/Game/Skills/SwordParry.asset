@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b756ff8988447b74f912db4fd07edfb8, type: 3}
+  m_Name: SwordParry
+  m_EditorClassIdentifier: 
+  displayName: "\u5251\u5F0F\u62DB\u67B6"
+  technique: 3
+  manaCost: 0
+  cooldown: 0.9
+  startup: 0.04
+  active: 0.42
+  recovery: 0.36
+  strikes: 1
+  damage: 1
+  radius: 0.8
+  forwardOffset: 0.95
+  dashSpeed: 0
+  stagger: 12
+  counterType: 0
+  nextHitMultiplier: 3
+  bonusDuration: 2.6
+  manaRefund: 12
+  chargeReward: 24
